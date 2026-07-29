@@ -1,54 +1,41 @@
 <!DOCTYPE html>
 <html 
     lang="en" 
-    class="url"
+    class="all"
 >
-
-
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Gwen's World</title>
         <link rel="icon" type="image/x-icon" href="./images/favicon.ico">
+        <link rel="stylesheet" href="./styles.css">
     </head>
 
     <body>
-        <h1>
-            Welcome to Gwen World
+        <main class="container">
+            <h1>
+                Welcome to Gwen World
 
-            <img 
-                id="foxGirl" 
-                src="./images/me.png" 
-                alt="pixel art fox girl" 
-                onmousedown="document.getElementById('foxGirl').src='./images/me_clsoed.png'"
-                onmouseup="document.getElementById('foxGirl').src='./images/me.png'"
-                width="100"
-                height="100"
-            >
-        </h1>
-        <h2>
-            This site is currently under construction!
-            <img
-                id="construction" 
-                src="./images/under-construction90s-90s.gif" 
-                alt="pixel art construction sign" 
-                width="100"
-                height="100"
-            >
-        </h2>
-
+                <img 
+                    id="foxGirl" 
+                    src="./images/me.png" 
+                    alt="pixel art fox girl" 
+                    onmousedown="document.getElementById('foxGirl').src='./images/me_clsoed.png'"
+                    onmouseup="document.getElementById('foxGirl').src='./images/me.png'"
+                    width="100"
+                    height="100"
+                >
+            </h1>
+            <h2>
+                This site is currently under construction!
+                <img
+                    id="construction" 
+                    src="./images/under-construction90s-90s.gif" 
+                    alt="pixel art construction sign" 
+                    width="100"
+                    height="100"
+                >
+            </h2>
+        </main>
     </body>
 </html>
-
-<style>
-    .url {
-        cursor: url(./images/wand.png),auto;
-        background-image: url(./images/background.png);
-    }
-    body {
-        background-color: plum;
-        font-family: 'Courier New', Courier, monospace;
-        text-align: center;
-        padding-top: 5px;
-    }
-</style>
